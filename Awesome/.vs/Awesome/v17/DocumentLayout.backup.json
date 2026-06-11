@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\areas\\adminpanel\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\areas\\adminpanel\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\areas\\adminpanel\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\areas\\adminpanel\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\controllers\\employercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\controllers\\employercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\areas\\adminpanel\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\areas\\adminpanel\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\areas\\adminpanel\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\areas\\adminpanel\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\models\\base\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\models\\base\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\areas\\adminpanel\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\areas\\adminpanel\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\awesome.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\awesome.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\migrations\\20260611072525_description.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\migrations\\20260611072525_description.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|c:\\users\\cff\\desktop\\exam\\awesome\\awesome\\migrations\\20260611071645_createtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C401F47D-1E2F-44D3-B0CD-F4099BA13856}|Awesome\\Awesome.csproj|solutionrelative:awesome\\migrations\\20260611071645_createtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Areas\\AdminPanel\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Awesome\\Areas\\AdminPanel\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Areas\\AdminPanel\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Awesome\\Areas\\AdminPanel\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T10:01:36.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Awesome\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Awesome\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T10:00:44.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployerController.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Controllers\\EmployerController.cs",
+              "RelativeDocumentMoniker": "Awesome\\Controllers\\EmployerController.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Controllers\\EmployerController.cs",
+              "RelativeToolTip": "Awesome\\Controllers\\EmployerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:12:56.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Awesome\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Awesome\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAwwFAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T07:39:28.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Program.cs",
+              "RelativeDocumentMoniker": "Awesome\\Program.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Program.cs",
+              "RelativeToolTip": "Awesome\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:16:46.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Awesome\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Awesome\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:17:28.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Awesome\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Awesome\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T05:35:09.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Areas\\AdminPanel\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Awesome\\Areas\\AdminPanel\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Areas\\AdminPanel\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Awesome\\Areas\\AdminPanel\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:02:40.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Areas\\AdminPanel\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Awesome\\Areas\\AdminPanel\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Areas\\AdminPanel\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Awesome\\Areas\\AdminPanel\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:01:28.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Areas\\AdminPanel\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Awesome\\Areas\\AdminPanel\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Areas\\AdminPanel\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Awesome\\Areas\\AdminPanel\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAL4BAAAAAAAAAADwvz8CAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:05:58.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Awesome\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Awesome\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T10:00:46.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Awesome\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Awesome\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:47:10.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Awesome\\Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Awesome\\Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:01:56.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Employer.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Models\\Base\\Employer.cs",
+              "RelativeDocumentMoniker": "Awesome\\Models\\Base\\Employer.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Models\\Base\\Employer.cs",
+              "RelativeToolTip": "Awesome\\Models\\Base\\Employer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:06:46.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\ViewModels\\HomeVM.cs",
+              "RelativeDocumentMoniker": "Awesome\\ViewModels\\HomeVM.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\ViewModels\\HomeVM.cs",
+              "RelativeToolTip": "Awesome\\ViewModels\\HomeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:22:20.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Areas\\AdminPanel\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Awesome\\Areas\\AdminPanel\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Areas\\AdminPanel\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Awesome\\Areas\\AdminPanel\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T08:05:32.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260611072525_Description.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Migrations\\20260611072525_Description.cs",
+              "RelativeDocumentMoniker": "Awesome\\Migrations\\20260611072525_Description.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Migrations\\20260611072525_Description.cs",
+              "RelativeToolTip": "Awesome\\Migrations\\20260611072525_Description.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:25:26.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260611071645_createtable.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Migrations\\20260611071645_createtable.cs",
+              "RelativeDocumentMoniker": "Awesome\\Migrations\\20260611071645_createtable.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Migrations\\20260611071645_createtable.cs",
+              "RelativeToolTip": "Awesome\\Migrations\\20260611071645_createtable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:16:45.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Awesome.csproj",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Awesome.csproj",
+              "RelativeDocumentMoniker": "Awesome\\Awesome.csproj",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\Awesome.csproj",
+              "RelativeToolTip": "Awesome\\Awesome.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-11T06:19:47.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\appsettings.json",
+              "RelativeDocumentMoniker": "Awesome\\appsettings.json",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Exam\\Awesome\\Awesome\\appsettings.json",
+              "RelativeToolTip": "Awesome\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-11T06:49:34.936Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
